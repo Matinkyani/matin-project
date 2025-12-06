@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>table prtoject</title>
+        <link rel="stylesheet" href="/style/flexbox.css">
+        <link rel="stylesheet" href="/style/table.css">
+    </head>
+    <body>
+        <section class="app-container">
+            <!-- header -->
+            <header class="header">
+                <div class="logo">
+                    <img src="/images/img1.jpg" alt="logo">
+                </div>
+                <nav class="menu">
+                    <ul>
+                        <li><a href="#">خانه</a></li>
+                        <li><a href="#">محصولات</a></li>
+                        <li><a href="#">درباره ما</a></li>
+                        <li><a href="#">تماس با ما</a></li>
+                    </ul>
+                </nav>
+                <details class="d_mobile mobileMenu">
+                    <summary>
+                        <img class="color_white" src="/images/svg/menu-svgrepo-com.svg" alt="">
+                    </summary>
+                    <ul class="p_absoulote right_1 zindex_1">
+                        <li><a href="#">خانه</a></li>
+                        <li><a href="#">محصولات</a></li>
+                        <li><a href="#">درباره ما</a></li>
+                        <li><a href="#">تماس با ما</a></li>
+                    </ul>
+                </details>
+            </header>
+            <!-- main -->
+            <main class="main">
+                <h1>محصولات ما</h1>
+                <table dir="rtl">
+                    <thead class="p_sticky">
+                        <tr class="mt_1">
+                            <th>نام محصول</th>
+                            <th>قیمت</th>
+                            <th>تصویر</th>
+                            <th> تعداد</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr class="mt_1">
+                            <td>کابل شارژ</td>
+                            <td>15,000,000تومان</td>
+                            <td>
+                                <a href="#product1">
+                                    <img class="height_2 scale" src="/images/img1.jpg" alt="">
+                                </a>
+                            </td>
+                            <td>10</td>
+                        </tr>
+                        <tr class="mt_1">
+                            <td>سوزنی</td>
+                            <td>8,000,000 تومان</td>
+                            <td>
+                                <a href="#product2">
+                                    <img class="height_2 scale" src="/images/img2.jpg" alt="">
+                                </a>
+                            </td>
+                            <td>20</td>
+                        </tr>
+                        <tr class="mt_1">
+                            <td>otg</td>
+                            <td>8,000,000 تومان</td>
+                            <td> <a href="#product3">
+                                <img class="height_2 scale" src="/images/img3.jpg" alt=""></td>
+                                <td>20</td>
+                            </tr>
+                            <tr class="mt_1">
+                                <td>شارژر فندکی</td>
+                                <td>8,000,000 تومان</td>
+                                <td> <a href="#product4">
+                                    <img class="height_2 scale" src="/images/img4.jpg" alt=""></td>
+                                    <td>20</td>
+                                </tr>
+                            </tbody>
+                            <tfoot class="bg_green">
+                                <tr class="mt_1">
+                                    <td colspan="3">جمع کل</td>
+                                    <td>70</td>
+                                    
+                                </tr>
+                            </tfoot>
+                            
+                        </table>
+                        <div
+                        id="product1" class="productModel d_flex align_item_center justify_content_center background_blur_black left_0 top_0 p_absoulote height_100 w_100">
+                        <img class="w_50 drop_shodow" src="/images/img1.jpg" alt="">
+                        <a class="close_btn top_0 left_0 p_absoulote m_2" href="#">❌</a>
+                    </div>
+                    <div
+                    id="product2" class="productModel d_flex align_item_center justify_content_center background_blur_black left_0 top_0 p_absoulote height_100 w_100">
+                    <img class="w_50 drop_shodow" src="/images//img2.jpg" alt="">
+                    <a class="close_btn top_0 left_0 p_absoulote m_2" href="#">❌</a>
+                </div>
+                <div
+                id="product3" class="productModel d_flex align_item_center justify_content_center background_blur_black left_0 top_0 p_absoulote height_100 w_100">
+                <img class="w_50 drop_shodow" src="/images/img3.jpg" alt="">
+                <a class="close_btn top_0 left_0 p_absoulote m_2" href="#">❌</a>
+            </div>
+            <div
+            id="product4" class="productModel d_flex align_item_center justify_content_center background_blur_black left_0 top_0 p_absoulote height_100 w_100">
+            <img class="w_50 drop_shodow" src="/images/img4.jpg" alt="">
+            <a class="close_btn top_0 left_0 p_absoulote m_2" href="#">❌</a>
+        </div>
+    </main>
+    <!-- footer -->
+    <footer class="footer">
+        <p>&copy;تمامی حقوق محفوظ است 2023</p>
+    </footer>
+    
+    
+</section>
+
+</body>
+</html>
